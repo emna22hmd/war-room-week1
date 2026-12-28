@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.ipynb
+
+data/*
+!data/*.dvc
+!data/.gitignore
+
+artifacts/*
+!artifacts/*.dvc
+!artifacts/.gitignore

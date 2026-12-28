@@ -9,3 +9,7 @@ data/*
 artifacts/*
 !artifacts/*.dvc
 !artifacts/.gitignore
+
+# MLflow tracking
+mlruns/
+mlruns.db
